@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='38' fill='white'%3E%2B%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Calculator">
+      <div class="display">
+        <div id="expression" class="expression" aria-live="polite"></div>
+        <div id="result" class="result" aria-live="polite">0</div>
+      </div>
+      <div class="keys">
+        <button class="key utility" data-action="clear">AC</button>
+        <button class="key utility" data-action="sign">+/-</button>
+        <button class="key utility" data-action="percent">%</button>
+        <button class="key operator" data-value="/">&divide;</button>
+
+        <button class="key number" data-value="7">7</button>
+        <button class="key number" data-value="8">8</button>
+        <button class="key number" data-value="9">9</button>
+        <button class="key operator" data-value="*">&times;</button>
+
+        <button class="key number" data-value="4">4</button>
+        <button class="key number" data-value="5">5</button>
+        <button class="key number" data-value="6">6</button>
+        <button class="key operator" data-value="-">&minus;</button>
+
+        <button class="key number" data-value="1">1</button>
+        <button class="key number" data-value="2">2</button>
+        <button class="key number" data-value="3">3</button>
+        <button class="key operator" data-value="+">+</button>
+
+        <button class="key number zero" data-value="0">0</button>
+        <button class="key number" data-value=".">.</button>
+        <button class="key equals" data-action="equals">=</button>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
